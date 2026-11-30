@@ -1,5 +1,18 @@
 # Changelog
 
+## [4.23.2](https://github.com/rolehippie/kubetools/compare/v4.23.1...v4.23.2) (2026-11-30)
+
+* automated readme update [skip ci] ([0982424](https://github.com/rolehippie/kubetools/commit/098242479a355e159359457bbf372a98e4e4c94f))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#368](https://github.com/rolehippie/kubetools/issues/368)) ([a54e7ef](https://github.com/rolehippie/kubetools/commit/a54e7efbd55febf66ac504b42755b04c1c64577c))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#364](https://github.com/rolehippie/kubetools/issues/364)) ([2429204](https://github.com/rolehippie/kubetools/commit/24292046d89391042e499811ccddedb821548b02))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#365](https://github.com/rolehippie/kubetools/issues/365)) ([93d4924](https://github.com/rolehippie/kubetools/commit/93d4924d829a1196d664b9e37f15844aa7ef407a))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#366](https://github.com/rolehippie/kubetools/issues/366)) ([421590c](https://github.com/rolehippie/kubetools/commit/421590cd10b138858bb3a246a697e6c1a882fa93))
+* **mise:** update dependency prek to v0.5.12 ([#367](https://github.com/rolehippie/kubetools/issues/367)) ([a55d769](https://github.com/rolehippie/kubetools/commit/a55d7699799ee33339007ce205e80ab75b9e6677))
+* **patch:** update dependency argoproj/argo-cd to v3.6.3 ([#363](https://github.com/rolehippie/kubetools/issues/363)) ([3468b38](https://github.com/rolehippie/kubetools/commit/3468b38e9f05f03932d411ba72e06677de91d7ab))
+
 ## [4.23.1](https://github.com/rolehippie/kubetools/compare/v4.23.0...v4.23.1) (2026-11-23)
 
 * automated readme update [skip ci] ([4535cda](https://github.com/rolehippie/kubetools/commit/4535cdac2340aead25625b13b3e7d50dfa63878f))
