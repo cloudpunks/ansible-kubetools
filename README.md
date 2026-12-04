@@ -96,7 +96,7 @@ Version of argocd to install
 #### Default value
 
 ```YAML
-kubetools_argocd_version: 3.6.3
+kubetools_argocd_version: 3.6.4
 ```
 
 ### kubetools_clusterctl_arch
@@ -306,7 +306,7 @@ Version of sonobuoy to install
 #### Default value
 
 ```YAML
-kubetools_sonobuoy_version: 0.57.5
+kubetools_sonobuoy_version: 0.57.6
 ```
 
 ### kubetools_stern_arch
