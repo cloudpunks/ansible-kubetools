@@ -1,5 +1,16 @@
 # Changelog
 
+## [4.25.1](https://github.com/rolehippie/kubetools/compare/v4.25.0...v4.25.1) (2026-12-21)
+
+* automated readme update [skip ci] ([05a91c2](https://github.com/rolehippie/kubetools/commit/05a91c2e15f2e3b561a1285d981fbd1e0de0510b))
+* automated readme update [skip ci] ([48022d4](https://github.com/rolehippie/kubetools/commit/48022d4fab7340b91e3872272a972bbaafed21b0))
+
+### Dependencies
+
+* **mise:** update dependency prek to v0.6.2 ([#377](https://github.com/rolehippie/kubetools/issues/377)) ([46a8e44](https://github.com/rolehippie/kubetools/commit/46a8e44a58d1bff35ff8bb454b1d85eed8f5827b))
+* **patch:** update dependency argoproj/argo-cd to v3.6.7 ([#375](https://github.com/rolehippie/kubetools/issues/375)) ([e2dc562](https://github.com/rolehippie/kubetools/commit/e2dc5628d641f4733efed6c41c6ac7d5f3c5e574))
+* **patch:** update dependency kubernetes-sigs/cluster-api to v1.15.1 ([#376](https://github.com/rolehippie/kubetools/issues/376)) ([e95a602](https://github.com/rolehippie/kubetools/commit/e95a602653230526f1e908666b99cdb493bde046))
+
 ## [4.25.0](https://github.com/rolehippie/kubetools/compare/v4.24.0...v4.25.0) (2026-12-15)
 
 * automated readme update [skip ci] ([8af04fa](https://github.com/rolehippie/kubetools/commit/8af04fa0f0f5f0de0557656532cbf00b260e8d14))
